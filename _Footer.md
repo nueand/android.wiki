@@ -1,1 +1,1 @@
-Visit Our [Techindroid](http://techindroid.com/).
+Visit Our Blog [Techindroid](http://techindroid.com/).
